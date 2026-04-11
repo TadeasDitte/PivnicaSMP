@@ -3,8 +3,9 @@ services:
     image: itzg/minecraft-server
     environment:
       EULA: "true"
-      VERSION: "1.21.11"
+      VERSION: "1.20.1"
       TYPE: FABRIC
+      
     volumes:
       - data:/data
     stdin_open: true
